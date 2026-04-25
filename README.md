@@ -64,6 +64,7 @@ A curated list of awesome resources about typing, configuring and building keybo
 - [Dvorak-fr](http://www.algo.be/ergo/dvorak-fr.html)
 - [Qwerty-fr](http://marin.jb.free.fr/qwerty-fr/)
 - [Qwerty Lafayette](http://fabi1cazenave.github.io/qwerty-lafayette/)
+- [KeyboardTester.click](https://keyboardtester.click) - Free open-source browser keyboard tester: chatter detection, NKRO, polling rate Hz, switch sound analyzer, key repeat rate.
 
 ## Hardware
 
