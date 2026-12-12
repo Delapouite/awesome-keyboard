@@ -38,6 +38,10 @@ A curated list of awesome resources about typing, configuring and building keybo
 - [AutoHotkey](https://www.autohotkey.com) - macro-creation and automation software for Windows
 - [WinCompose](https://github.com/samhocevar/wincompose) - a compose key for Windows, free and opensource
 
+#### Web
+
+- [keyboard-tester](https://github.com/kartarioofficial-cmd/keyboard-tester) - dependency-free browser keyboard tester: ANSI/ISO/JIS layouts, rollover counter and key chatter detection
+
 ### Layouts
 
 #### DE
